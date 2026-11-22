@@ -6,12 +6,22 @@ format: deck-typst
 ---
 
 <!--
-Your slide deck: one slide a week (course rules, "Weekly slide"), the week's
-exhibit and your own 50 to 100 words about it. The build renders it to
+Your slide deck: two slides a week (syllabus, "Class structure"), a table
+slide and a figure slide, each with the week's exhibit and your own 50 to 100
+words about it. The build renders it to
 deck.pdf, which the Deck page of your minisite shows; it follows
 Georgetown's look (format deck-typst, from _extensions/deck/). Each ## heading
 starts a slide. Add each new slide below the last one by copying this
-pattern; exhibits are files run.R writes into exhibits/ (a figure as .png).
+pattern; exhibits are files run.R writes into exhibits/ (a figure as .png, a
+table as a Markdown file brought in with include).
+
+## Week 2: Policy data table
+
+::: {layout="[50,50]"}
+{{< include exhibits/week02-table.md >}}
+
+Your 50 to 100 words about this exhibit.
+:::
 
 ## Week 2: Policy data map
 

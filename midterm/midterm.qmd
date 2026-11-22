@@ -36,11 +36,11 @@ Every sentence in this file is your own. Your agent writes the code that makes y
 
 ### Sampling plan
 
-<!-- Your sample and its size. Your survey (weeks 7 and 8) and your power simulation (week 9) belong here. Until you have them, name the parts you will add. -->
+<!-- Your sample and its size, as planned at the mid-term. Your power simulation (week 9) comes later as a dated amendment under Amendments, and your survey (weeks 7 and 8) goes in the final paper. Name the parts you will add. -->
 
 ### Analysis plan
 
-<!-- Your main estimate: its outcome, its comparison, its controls, and its weights, written as your estimating equation with every term defined. Your secondary outcomes, your multiple-testing approach, and your heterogeneity and mechanism tests (week 10) belong here. Until you have them, name the parts you will add. Plan no exploratory analyses here. -->
+<!-- Your main estimate: its outcome, its comparison, its controls, and its weights, written as your estimating equation with every term defined. Your secondary outcomes, your multiple-testing approach, and your heterogeneity and mechanism tests come later, in week 10, as a dated amendment under Amendments. Name the parts you will add. Plan no exploratory analyses here. -->
 
 ## Results
 
@@ -52,11 +52,15 @@ Every sentence in this file is your own. Your agent writes the code that makes y
 
 ## Design table
 
-<!-- One row for each hypothesis, with the five columns of the Nature template: question, hypothesis, sampling plan, analysis plan, and interpretation given different outcomes. Add a row whenever you add a hypothesis. -->
+<!-- One row for each hypothesis, with the five columns of the Nature template: question, hypothesis, sampling plan, analysis plan, and interpretation given different outcomes. Add a row whenever you add a hypothesis. The design table is the one part of the registered report you keep updating after the mid-term. -->
 
 | Question | Hypothesis | Sampling plan | Analysis plan | Interpretation given different outcomes |
 |----------|------------|---------------|---------------|------------------------------------------|
 |          |            |               |               |                                          |
+
+## Amendments
+
+<!-- The report above stays as you submitted it at the mid-term. Each change after that is an amendment here, headed with the date you write it, in your own words: week 9 adds your power section, week 10 your outcome hierarchy, multiple-testing approach, and heterogeneity and mechanism tests. -->
 
 ## References
 
