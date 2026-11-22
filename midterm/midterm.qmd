@@ -44,7 +44,7 @@ Every sentence in this file is your own. Your agent writes the code that makes y
 
 ## Results
 
-<!-- Table 1 and Figure 1. Table 1 is your balance table, comparing your treated and comparison groups before the policy, or the descriptive statistics your design depends on. Figure 1 is a static figure that illustrates your design: how treatment is assigned and which comparison identifies your effect. It is separate from your animated figure. Other exhibits from weeks 4 and 5 may follow these two. Do not estimate the effect of the policy. -->
+<!-- Table 1 and Figure 1. Table 1 is your balance table, comparing your treated and comparison groups before the policy, or the descriptive statistics your design depends on. Figure 1 is a static figure that illustrates your design: how treatment is assigned and which comparison identifies your effect. Other exhibits from weeks 4 and 5 may follow these two. Do not estimate the effect of the policy. -->
 
 ## Discussion
 
