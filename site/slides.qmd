@@ -1,0 +1,16 @@
+---
+title: "Slides"
+toc: false
+body-classes: deck-page
+filters:
+  - slides.lua
+---
+
+<!--
+Lists every slide file in slides/ as a PDF, newest last, and shows the
+newest one below. The list is made at each build (site/slides.lua). Do not
+edit.
+-->
+
+::: {#slide-list}
+:::

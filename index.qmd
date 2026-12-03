@@ -7,10 +7,11 @@ subtitle: "Partner One and Partner Two"
 The landing page of your minisite. Every sentence on it is yours (course AI
 policy); your agent builds the site and draws the figures, nothing else.
 It starts as the pair and policy with an abstract and grows into your
-pre-analysis plan. Exhibits come from files run.R writes into exhibits/.
+pre-analysis plan. A figure on this page comes from exhibits/, written by
+run.R: ![](exhibits/week-02-figure.png)
 -->
 
-[Deck](deck/index.qmd) · [Registered report](midterm/index.qmd) · [Final paper](final/index.qmd) · [Repository]({{< env REPO_URL >}})
+[Slides](site/slides.qmd) · [Registered report](site/report.qmd) · [Final paper](site/paper.qmd) · [Repository]({{< env REPO_URL >}})
 
 ## Abstract
 

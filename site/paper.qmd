@@ -1,0 +1,9 @@
+---
+title: "Final paper"
+pdf: ../papers/final.pdf
+toc: false
+---
+
+<!-- Shows the final paper, papers/final.qmd, as a PDF. Do not edit. -->
+
+{{< include _paper.md >}}

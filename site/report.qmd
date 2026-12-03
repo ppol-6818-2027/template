@@ -1,0 +1,9 @@
+---
+title: "Registered report"
+pdf: ../papers/midterm.pdf
+toc: false
+---
+
+<!-- Shows the registered report, papers/midterm.qmd, as a PDF. Do not edit. -->
+
+{{< include _paper.md >}}

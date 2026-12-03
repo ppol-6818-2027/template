@@ -11,7 +11,7 @@ This file is your registered report. A registered report is a pre-analysis plan 
 
 Write about 2,000 words, counting the introduction through the discussion. The summary, the references, the exhibits, and the design table do not count. Describe your planned analyses in the future tense. Keep the headings and their order, and write your text under each one.
 
-Every sentence in this file is your own. Your agent writes the code that makes your exhibits and saves them in this folder. It may place an exhibit, format a table, and fix a reference in this file. It never writes or rewords a sentence.
+Every sentence in this file is your own. Your agent writes the code that makes your exhibits with `run.R` and saves them in `exhibits/`. It may place an exhibit, format a table, and fix a reference in this file. It never writes or rewords a sentence.
 -->
 
 ## Summary

@@ -1,21 +1,23 @@
-# The minisite: a landing page, the slide deck and the two papers, built into
-# docs/, the only public part of this repository. Build it with
-# ppol6818::build_site(). The deck and each paper render to a PDF (formats
-# deck-typst and paper-typst, from _extensions/), and a page shows each PDF
-# (deck/index.qmd, midterm/index.qmd, final/index.qmd). Nothing runs during the build: run.R
-# writes the exhibits into exhibits/, midterm/exhibits/ and final/exhibits/,
-# and the pages and papers show them.
+# The minisite, built into docs/, the only public part of this repository.
+# Build it with ppol6818::build_site() (Build minisite in the PPOL 6818
+# section). Nothing runs during the build: run.R writes every table and
+# figure into exhibits/, and the pages, slides and papers show them.
+#
+#   index.qmd          the landing page
+#   slides/*.qmd       one slide file per week, and the two talks: each a PDF
+#                      (format deck-typst, set in slides/_metadata.yml)
+#   papers/*.qmd       the registered report and the final paper: each a PDF
+#                      (format paper-typst)
+#   site/              the pages that show those PDFs, and the site's look;
+#                      students never edit it
 project:
   type: website
   output-dir: docs
   render:
     - index.qmd
-    - deck.qmd
-    - deck/index.qmd
-    - midterm/midterm.qmd
-    - midterm/index.qmd
-    - final/final.qmd
-    - final/index.qmd
+    - slides/*.qmd
+    - papers/*.qmd
+    - site/*.qmd
   resources:
     - /exhibits/*
 
@@ -25,11 +27,11 @@ website:
     left:
       - href: index.qmd
         text: Plan
-      - href: deck/index.qmd
-        text: Deck
-      - href: midterm/index.qmd
+      - href: site/slides.qmd
+        text: Slides
+      - href: site/report.qmd
         text: Registered report
-      - href: final/index.qmd
+      - href: site/paper.qmd
         text: Final paper
 
   page-footer:

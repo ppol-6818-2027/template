@@ -17,3 +17,7 @@ _site/
 /.quarto/
 
 **/*.quarto_ipynb
+
+# Co-typing side files (a file changed on disk while shared)
+.cotype-trace/
+*.outside.*

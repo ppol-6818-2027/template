@@ -11,7 +11,7 @@ This file is your final paper. It turns your registered report into a short arti
 
 Write 4,000 to 5,000 words, counting the introduction through the conclusion. Include at most five tables and figures, each no longer than one page. Further exhibits go in the appendix. The design table stays in your registered report and does not appear here. Keep the headings and their order, and write your text under each one.
 
-Every sentence in this file is your own. Your agent writes the code that makes your exhibits and saves them in this folder. It may place an exhibit, format a table, and fix a reference in this file. It never writes or rewords a sentence.
+Every sentence in this file is your own. Your agent writes the code that makes your exhibits with `run.R` and saves them in `exhibits/`. It may place an exhibit, format a table, and fix a reference in this file. It never writes or rewords a sentence.
 -->
 
 ## Abstract

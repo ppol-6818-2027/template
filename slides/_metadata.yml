@@ -1,0 +1,5 @@
+# Every file in slides/ is a PDF deck in Georgetown's look (format
+# deck-typst, from _extensions/deck/). Put your names here once; every
+# slide file uses them.
+format: deck-typst
+author: "Pair NN: your names"

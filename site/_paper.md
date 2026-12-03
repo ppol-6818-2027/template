@@ -1,5 +1,5 @@
 <!--
-The page for a paper on the minisite (midterm/index.qmd and final/index.qmd
+The page for a paper on the minisite (site/report.qmd and site/paper.qmd
 include it): a link that opens the PDF, then the PDF itself. Phones show
 only the link, because their browsers handle an embedded PDF badly.
 -->
