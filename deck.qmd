@@ -7,8 +7,8 @@ format: deck-typst
 
 <!--
 Your slide deck: two slides a week (syllabus, "Class structure"), a table
-slide and a figure slide, each with the week's exhibit and your own 50 to 100
-words about it. The build renders it to
+slide and a figure slide. Every slide has the same layout: your own bullet
+points on the left and the week's exhibit on the right. The build renders it to
 deck.pdf, which the Deck page of your minisite shows; it follows
 Georgetown's look (format deck-typst, from _extensions/deck/). Each ## heading
 starts a slide. Add each new slide below the last one by copying this
@@ -18,16 +18,20 @@ table as a Markdown file brought in with include).
 ## Week 2: Policy data table
 
 ::: {layout="[50,50]"}
-{{< include exhibits/week02-table.md >}}
+- Your first point about the table.
+- Your second point.
+- Your third point.
 
-Your 50 to 100 words about this exhibit.
+{{< include exhibits/week02-table.md >}}
 :::
 
 ## Week 2: Policy data map
 
 ::: {layout="[50,50]"}
-![](exhibits/week02.png)
+- Your first point about the figure.
+- Your second point.
+- Your third point.
 
-Your 50 to 100 words about this exhibit.
+![](exhibits/week02.png)
 :::
 -->
