@@ -4,29 +4,34 @@ title: "Week 2: Our policy and where it varies"
 
 <!--
 Your two slides for week 2 (the week 2 sheet, step 7). Next week has its own
-file, slides/week-03.qmd, and so on. Each slide holds one exhibit and your
-own 50 to 100 words about it. Each ## heading starts a slide.
+file, slides/week-03.qmd, and so on. Every slide has the same layout: your
+bullet points on the left, in your own words, and one exhibit on the right.
+Each ## heading starts a slide.
 
 Your agent writes the code for each exhibit in R/week-02.R, which run.R
 runs, and the files land in exhibits/. It may put an exhibit on a slide,
 replacing the line that says where it goes:
   a table:   {{< include ../exhibits/week-02-table.md >}}
   a figure:  ![](../exhibits/week-02-figure.png)
-You write every word.
+You write every bullet point.
 -->
 
 ## Table slide: a title in your words
 
 ::: {layout="[50,50]"}
-The table goes here.
+- Your first point about the table.
+- Your second point.
+- Your third point.
 
-Your 50 to 100 words about the table.
+The table goes here.
 :::
 
 ## Figure slide: a title in your words
 
 ::: {layout="[50,50]"}
-The figure goes here.
+- Your first point about the figure.
+- Your second point.
+- Your third point.
 
-Your 50 to 100 words about the figure.
+The figure goes here.
 :::

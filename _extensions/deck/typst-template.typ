@@ -55,8 +55,8 @@
   }
   show heading.where(level: 3): set text(font: sans, size: 20pt, weight: 600, fill: gu-blue)
 
-  // An exhibit beside its words (layout="[50,50]" in deck.qmd): the words
-  // a size smaller, so a hundred of them fit beside the exhibit.
+  // Every content slide (layout="[50,50]"): the bullet points on the left,
+  // a size smaller, and the exhibit on the right.
   show grid: set text(size: 15pt)
   show grid: set par(leading: 0.55em)
   show figure: set align(center)
