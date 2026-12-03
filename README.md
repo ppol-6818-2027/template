@@ -17,7 +17,7 @@ Every sentence in those files is your own. Your agent writes the code:
 - `R/` holds those scripts: `R/download.R` and `R/prepare.R` for the data, then one script for each week, such as `R/week-02.R`.
 - `exhibits/` holds every table and figure the scripts make. Your slides, your landing page and both papers all take their tables and figures from here.
 
-You never edit the rest: `docs/` is your built website, and `site/`, `_extensions/`, `_quarto.yml`, `AGENTS.md`, `CLAUDE.md`, `.pad` and `.Rprofile` belong to the course. Downloaded data go in `data/`, which never leaves your codespace.
+You never edit the rest: `docs/` is your built website, and `site/`, `_extensions/`, `_quarto.yml`, `AGENTS.md`, `CLAUDE.md` and `.Rprofile` belong to the course. Downloaded data go in `data/`, which never leaves your codespace.
 
 ## Every week, in this order
 
@@ -50,7 +50,7 @@ Each week's slide file appears in `slides/` when its week opens, with a note at 
 
 ## Typing together
 
-You and your partner can type in the same file at the same time, as in a shared document, in the files listed in `.pad`: your landing page, your slides, your two papers and `run.R`. Everything else moves through Pull and Sync Changes, so agree who edits which script when you both work at once.
+You and your partner can type in the same file at the same time, as in a shared document. Every file you or your agent write by hand is shared this way: your landing page, your slides, your papers, `run.R` and the scripts in `R/`. Files the code makes are never shared live, because each of you makes them again by running `run.R` or building the website: the tables and figures in `exhibits/`, the website in `docs/`, and the data in `data/`. Those move through Pull and Sync Changes.
 
 ## Your website
 

@@ -14,9 +14,10 @@ The course AI policy (syllabus, "AI policy") governs this repository.
 
 - **The student writes** `index.qmd` (the landing page), the slide files in `slides/` (one per week, `slides/week-NN.qmd`, and the two talks, `slides/midterm-talk.qmd` and `slides/final-talk.qmd`), and the two papers, `papers/midterm.qmd` (the registered report) and `papers/final.qmd` (the final paper).
 - **You write** `run.R`, the scripts in `R/` and the files they write in `exhibits/`. One run file: `run.R` at the root sources `R/download.R` and `R/prepare.R` (the data), then one script per week, `R/week-NN.R`, in order. A new script gets a line in `run.R`. Never add a second run file or a second exhibits folder.
+- **Generated files stay apart.** Code writes only into `exhibits/`, `docs/` and `data/`, never beside a source file, and nothing hand-written goes in those three folders. The partners type together live in every hand-written file (`.qmd`, `.R`, `.md`), so a generated file elsewhere would be shared and fought over.
 - **Exhibits** are named for the script that writes them: `exhibits/week-04-table1.md`, `exhibits/week-05-trends.png`. Any page, slide or paper may show any exhibit, so the same Table 1 serves the week 4 slide and the registered report.
 - You may change the layout of the slides and papers: add a slide's heading and its exhibit, place an exhibit, format a table, fix a cross-reference or a citation. Never write or reword a sentence in them, and never write in the comments that hold the instructions. This includes captions and table notes: the student writes them.
-- Keep `format: paper-typst` in each paper's front matter. Do not edit `_extensions/`, `site/`, `_quarto.yml`, `slides/_metadata.yml` or `.pad` (the list of files the pair types in together).
+- Keep `format: paper-typst` in each paper's front matter. Do not edit `_extensions/`, `site/`, `_quarto.yml` or `slides/_metadata.yml`.
 
 ## Show that the code did what was intended
 
