@@ -1,20 +1,31 @@
 ---
-title: "Week 2: Our policy and where it varies"
+title: "Week 2: a title in your words"
 ---
 
 <!--
-Your two slides for week 2 (the week 2 sheet, step 7). Next week has its own
-file, slides/week-03.qmd, and so on. Every slide has the same layout: your
-bullet points on the left, in your own words, and one exhibit on the right.
-Each ## heading starts a slide.
+Your three slides for week 2 (the week 2 sheet, Assignment, says what each
+one shows). The first is your ideal experiment (step 2), with no exhibit:
+one bullet point for each of the six questions, about 200 words in all.
+Every slide with an exhibit has the same layout: your bullet points on the
+left, in your own words, and one exhibit on the right, with your note under
+it. Each ## heading starts a slide.
 
 Your agent writes the code for each exhibit in R/week-02.R, which run.R
 runs, and the files land in exhibits/. It may put an exhibit on a slide,
 replacing the line that says where it goes:
   a table:   {{< include ../exhibits/week-02-table.md >}}
   a figure:  ![](../exhibits/week-02-figure.png)
-You write every bullet point.
+You write every bullet point, every slide title and every note.
 -->
+
+## The ideal experiment: a title in your words
+
+- Who or what you would randomize.
+- To what: what the treated group gets, and what the others get.
+- What you would measure, in whom, and when.
+- Which comparison answers your question.
+- What stops you from running it.
+- Which comparison in existing data comes closest, and how it falls short.
 
 ## Table slide: a title in your words
 
@@ -23,7 +34,11 @@ You write every bullet point.
 - Your second point.
 - Your third point.
 
+::: {.exhibit}
 The table goes here.
+
+Note: what the table shows, its units, and its source, in your words.
+:::
 :::
 
 ## Figure slide: a title in your words
@@ -33,5 +48,9 @@ The table goes here.
 - Your second point.
 - Your third point.
 
+::: {.exhibit}
 The figure goes here.
+
+Note: what the figure shows, its units, and its source, in your words.
+:::
 :::

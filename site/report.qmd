@@ -1,9 +1,11 @@
 ---
 title: "Registered report"
-pdf: ../papers/midterm.pdf
 toc: false
+filters:
+  - pdf.lua
 ---
 
-<!-- Shows the registered report, papers/midterm.qmd, as a PDF. Do not edit. -->
+<!-- Shows the registered report, papers/midterm.qmd, as a PDF (site/pdf.lua). Do not edit. -->
 
-{{< include _paper.md >}}
+::: {.paper src="papers/midterm"}
+:::

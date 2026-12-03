@@ -45,7 +45,7 @@ main.content { max-width: 760px; }
 figure img, p img { border: 1px solid #e2e8f0; border-radius: 6px; }
 .nav-footer { border-top: 1px solid $gu-rule; font-size: 0.85rem; }
 
-// A paper's or the deck's page (site/_paper.md): the open button, then the
+// A paper's or the deck's page (site/pdf.lua): the open button, then the
 // PDF itself; phones show only the button.
 .paper-open { margin-bottom: 1rem; }
 .paper-embed { height: 85vh; border: 1px solid $gu-rule; border-radius: 6px; overflow: hidden; }
