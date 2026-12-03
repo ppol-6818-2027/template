@@ -28,8 +28,6 @@ week("R/week-02.R")   # the policy data map: a table and a map or timeline
 week("R/week-03.R")   # the causal diagram and the simulation
 week("R/week-04.R")   # the design's first exhibits
 week("R/week-05.R")   # outcome trends, the map and the sample table
-week("R/week-07.R")   # the survey form
-week("R/week-08.R")   # the recode and the survey checks
 week("R/week-09.R")   # power by simulation
 week("R/week-10.R")   # the outcome hierarchy and multiple testing
 week("R/week-11.R")   # preliminary results and robustness

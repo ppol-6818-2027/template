@@ -13,7 +13,7 @@ Partner One and Partner Two, PPOL 6818, Georgetown University, spring 2027.
 
 - **American Community Survey microdata from IPUMS USA.** `R/download.R` downloads the extract through the IPUMS API (it needs an IPUMS key in `IPUMS_API_KEY`) into `data/ipums/`. The IPUMS terms do not allow sharing the data, so this repository holds none of it. Samples: *the ACS years*. Variables: *the list*.
 - **The policy data map,** `data-map/policy.csv`: where and when the policy is in force, one row per *unit* and year, with the source of every value in its `source` column.
-- **The survey,** from week 7: the KoboToolbox form, `survey/form.xlsx`, and how its responses are read.
+- **The survey,** from week 7: the KoboToolbox form, `week-07/form.xlsx`, and its codebook, `week-07/codebook.md`. The responses stay on KoboToolbox and are never committed.
 
 Cite IPUMS USA in every paper that uses this extract, with the citation for the version you downloaded, from <https://usa.ipums.org/usa/cite.shtml>. It reads:
 
