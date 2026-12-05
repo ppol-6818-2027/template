@@ -3,6 +3,10 @@
 
 dir.create("data", showWarnings = FALSE)
 
+# 0. Demo on built-in data (before any download, works on a fresh clone)
+source("R/00-demo.R")
+source("R/00-demo-3d.R")
+
 # 1. Download data (example: see ppol6818's inst/examples/ipums-extract.R)
 # source("R/01-download.R")
 
