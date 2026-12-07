@@ -3,7 +3,7 @@
 // preprint"): Charter for text and math, 10 point on letter paper with one
 // inch margins, 1.15 spacing, title block and summary on page 1, numbered
 // headings, captions above exhibits, ruled tables, plain links. Students do
-// not edit this file; they write in midterm/midterm.qmd and final/final.qmd.
+// not edit this file; they write in papers/midterm.qmd and papers/final.qmd.
 
 #let paper(title: none, subtitle: none, authors: (), date: none, abstract: none, body) = {
   set document(title: title)

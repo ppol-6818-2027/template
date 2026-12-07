@@ -15,9 +15,11 @@ Partner One and Partner Two, PPOL 6818, Georgetown University, spring 2027.
 - **The policy data map,** `data-map/policy.csv`: where and when the policy is in force, one row per *unit* and year, with the source of every value in its `source` column.
 - **The survey,** from week 7: the KoboToolbox form, `week-07/form.xlsx`, and its codebook, `week-07/codebook.md`. The responses stay on KoboToolbox and are never committed.
 
-Cite IPUMS USA in every paper that uses this extract, with the citation for the version you downloaded, from <https://usa.ipums.org/usa/cite.shtml>. It reads:
+Cite IPUMS USA in every paper that uses this extract. The course extract is IPUMS USA Version 16.0, and its citation reads:
 
-> Steven Ruggles, Sarah Flood, *and the other authors listed there*. IPUMS USA: Version *N* [dataset]. Minneapolis, MN: IPUMS, *year*. https://doi.org/10.18128/D010.V*N*
+> Steven Ruggles, Sarah Flood, Matthew Sobek, Daniel Backman, Grace Cooper, Julia A. Rivera Drew, Stephanie Richards, Renae Rodgers, Jonathan Schroeder, and Kari C.W. Williams. IPUMS USA: Version 16.0 [dataset]. Minneapolis, MN: IPUMS, 2025. https://doi.org/10.18128/D010.V16.0
+
+If you download an extract of your own, the codebook IPUMS sends with it (the `.xml` file in `data/ipums/`) gives the citation for its version: use that one instead.
 
 ## Software
 
