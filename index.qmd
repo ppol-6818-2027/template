@@ -12,6 +12,7 @@ this page comes from exhibits/, written by run.R:
 ![](exhibits/week-02-figure.png)
 -->
 
+<!-- In week 7, add your survey form's link to the line below: [Survey form](https://...) -->
 [Slides](site/slides.qmd) · [Registered report](site/report.qmd) · [Final paper](site/paper.qmd) · [Repository]({{< env REPO_URL >}})
 
 ## Abstract
