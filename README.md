@@ -47,3 +47,4 @@ Then `ppol6818::build_site()` builds the slides and papers into `docs/`.
 - You write `index.qmd` (the landing page), `slides/` (one file a week, added as the week opens, and your two talks) and `papers/` (the registered report and the final paper, added in their weeks). Every sentence there is your own.
 - Your agent writes `run.R`, the scripts in `R/`, and the tables and figures they save in `exhibits/`.
 - `docs/` is your built minisite. `site/`, `_extensions/`, `_quarto.yml`, `AGENTS.md`, `CLAUDE.md` and `.Rprofile` belong to the course; do not edit them. Downloaded data go in `data/`, which Git ignores.
+- `chats/` holds each partner's conversations with Claude Code or Codex about this project, one folder per partner named for their GitHub username. The course saves them there at every commit; do not edit them.
