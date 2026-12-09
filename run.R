@@ -8,8 +8,8 @@
 # The course adds a week's script, R/week-NN.R, when that week opens, and
 # its line below runs from then on: nothing here needs switching on. A new
 # script of your own gets a line here, in the order it must run. Every table
-# and figure lands in exhibits/, which your slides, your landing page and
-# your two papers all show. The code writes the exhibits only; you write
+# and figure lands in exhibits/, which your slides and your two papers
+# show. The code writes the exhibits only; you write
 # every note, caption and footnote where the exhibit is shown. Only
 # aggregates go in exhibits/, never rows of data.
 
@@ -36,5 +36,6 @@ week("R/week-11.R")   # preliminary results and robustness
 # (README.md)
 writeLines(capture.output(sessionInfo()), "exhibits/session-info.txt")
 
-# Then build the minisite: Build minisite in the PPOL 6818 section, or
-# ppol6818::build_site() in the R console. Commit and push docs/ with it.
+# Then build the slides and papers into PDFs in docs/: Build minisite in the
+# PPOL 6818 section, or ppol6818::build_site() in the R console. Commit and
+# push docs/ with it.
