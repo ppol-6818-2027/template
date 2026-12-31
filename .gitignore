@@ -4,6 +4,12 @@ data/
 *.csv.gz
 *.dat.gz
 *.parquet
+*.rds
+*.rda
+*.RData
+*.feather
+*.fst
+*.zip
 *.xml
 
 # R and RStudio
