@@ -37,5 +37,5 @@ week("R/week-11.R")   # preliminary results and robustness
 writeLines(capture.output(sessionInfo()), "exhibits/session-info.txt")
 
 # Then build the slides and papers into PDFs in docs/: Build minisite in the
-# PPOL 6818 section, or ppol6818::build_site() in the R console. Commit and
-# push docs/ with it.
+# PPOL 6818 section, or ppol6818::build_site() in the R console. The course
+# saves docs/ to GitHub with the rest of your work.
